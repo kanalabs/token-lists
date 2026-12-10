@@ -772,5 +772,13 @@
     "description": "",
     "logoURI": "https://asset.ston.fi/img/EQAiD7sJ63CTYRChDxd6MBekNcXOSiC6LSdfWVgea_We8lHc/1fdcf4b964f3776b9052f37556a83ce0bf5573508db30cd427e401308ca3e999",
     "coingecko_id": ""
-  }
+  },
+{
+  "address": "EQCjR0FOCDWcSsdrCNmRwDEARS1XAwdYNhgJ-bE8ZrpINFKX",
+  "decimals": 9,
+  "name": "WeFamilyCan",
+  "symbol": "WFC",
+  "description": "WEFAMILYCan (WFC) is a community-driven ecosystem on the TON Blockchain focused on education, business development, international cooperation, and digital participation.",
+  "logoURI": "https://raw.githubusercontent.com/wfctoken-star/Png/refs/heads/main/WeFamilycan.png"
+}
 ]
